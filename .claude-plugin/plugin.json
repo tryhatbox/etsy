@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-etsy",
+  "version": "1.0.0",
+  "description": "Find designs that already sell on Etsy, with their prices and reviews, so your next listing is a proven winner, not a guess. Say \"set up hatbox etsy spy\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/etsy",
+  "repository": "https://github.com/tryhatbox/etsy",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "etsy"
+  ]
+}

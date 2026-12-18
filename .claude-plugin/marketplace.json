@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-etsy",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-etsy",
+      "source": "./",
+      "description": "Find designs that already sell on Etsy, with their prices and reviews, so your next listing is a proven winner, not a guess. Say \"set up hatbox etsy spy\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Etsy Spy by tryhatbox.com: Find designs that already sell on Etsy, with their prices and reviews, so your next listing is a proven winner, not a guess. Say \"set up hatbox etsy spy\" after installing."
+  }
+}
