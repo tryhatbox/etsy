@@ -10,6 +10,8 @@ Tell your AI agent (Claude Code, Codex, Cursor, OpenClaw):
 setup tryhatbox/etsy
 ```
 
+Type it with the slash: `setup tryhatbox etsy` (no slash) doesn't work. The web address works too:
+`set up hatbox - tryhatbox.com/etsy`.
 It asks for your email, connects Etsy Spy and tells you what to type first. You don't type any commands.
 Free to start: 100 credits, no card.
 
@@ -22,7 +24,7 @@ Claude Code plugin: `/plugin marketplace add tryhatbox/etsy`, then `/plugin inst
 
 - "I want my next Etsy listing to sell. Search Etsy for 'funny cat mom shirt' and show me the top 10 with price, reviews and shop."
 - "How many people search Google for 'personalized dog mom mug' each month? Give me 10 related ideas with real search numbers."
-- "What's trending on TikTok for 'Christmas sweater' this week, and what designs could I sell from it?"
+- "Rewrite my Etsy listing title and 13 tags for my 'funny cat mom shirt' from what buyers actually search, with real search numbers."
 
 ## How it works
 

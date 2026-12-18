@@ -12,6 +12,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/etsy", "setup github.com/tryhatbox/etsy", "set up hatbox etsy spy" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/etsy" (with the slash) or the URL form "set up hatbox - tryhatbox.com/etsy". Without the slash ("setup tryhatbox etsy") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -38,14 +39,17 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
    Codex: restart Codex. Cursor: open Settings > MCP and switch hatbox on (or restart Cursor). OpenClaw: start a
    new chat. If you can already see the Hatbox tools, skip the restart and run the first job now.
 5. Their first job, once the Hatbox tools are there: "I want my next Etsy listing to sell. Search Etsy for 'funny cat mom shirt' and show me the top 10 with price, reviews and shop."
-   First call: find_tools("etsy search results"), then run_tool on the top match (for example {"q": "funny cat mom shirt"}) (about 1 credit). Show the result as a short table.
-   Next things Etsy Spy can do for them: "How many people search Google for 'personalized dog mom mug' each month? Give me 10 related ideas with real search numbers." / "What's trending on TikTok for 'Christmas sweater' this week, and what designs could I sell from it?"
+   First call: run_tool("crawl4ai.etsy.search.products", {"query": "funny cat mom shirt"}) (about 1 credit). Show the result as a short table.
+   Next things Etsy Spy can do for them: "How many people search Google for 'personalized dog mom mug' each month? Give me 10 related ideas with real search numbers." / "Rewrite my Etsy listing title and 13 tags for my 'funny cat mom shirt' from what buyers actually search, with real search numbers."
+   Good to know for these calls:
+   - crawl4ai.etsy.search.products is a POST with the body {"query": ..., "limit"?: ..., "page"?: ...}: the param is query, not q.
+   - Title and tags (the rewrite ask): hatbox.google.keywords.ideas {"keyword": "funny cat mom shirt"}.
 
 ## What Etsy Spy does
 Find designs that already sell on Etsy, with their prices and reviews, so your next listing is a proven winner, not a guess.
 1. I want my next Etsy listing to sell. Search Etsy for 'funny cat mom shirt' and show me the top 10 with price, reviews and shop.
 2. How many people search Google for 'personalized dog mom mug' each month? Give me 10 related ideas with real search numbers.
-3. What's trending on TikTok for 'Christmas sweater' this week, and what designs could I sell from it?
+3. Rewrite my Etsy listing title and 13 tags for my 'funny cat mom shirt' from what buyers actually search, with real search numbers.
 
 ## Good to know
 - The connector link is private: anyone with it can spend the human's credits. Refer to it as "your private link
